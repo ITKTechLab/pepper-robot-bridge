@@ -32,7 +32,7 @@ pepper-bridge
 
 For lokal udvikling og tests er kun Python 2.7 (eller Py 3) påkrævet — NAOqi kan undværes via `--fake`-mode.
 
-> **Hvorfor ikke `pip install pepper-robot-bridge`?** Pakken er ikke publiceret på offentlig PyPI: NAOqi er ikke pip-installerbar, og pip-økosystemet droppede Py 2.7 i 2021. Brug setup-scriptsne nedenfor eller `pip install git+https://github.com/bakspace-itk/pepper-robot-bridge.git` med `pip<21`/`pip2`.
+> **Hvorfor ikke `pip install pepper-robot-bridge`?** Pakken er ikke publiceret på offentlig PyPI: NAOqi er ikke pip-installerbar, og pip-økosystemet droppede Py 2.7 i 2021. Brug setup-scriptsne nedenfor eller `pip install git+https://github.com/ITKTechLab/pepper-robot-bridge.git` med `pip<21`/`pip2`.
 
 ## Setup (én gang per maskine)
 
@@ -40,7 +40,7 @@ Setup-scriptsne under [scripts/](scripts/) opretter `.venv27/`, installerer pakk
 
 ```bash
 # Linux / macOS / WSL
-git clone https://github.com/bakspace-itk/pepper-robot-bridge
+git clone https://github.com/ITKTechLab/pepper-robot-bridge
 cd pepper-robot-bridge
 ./scripts/setup-linux.sh --naoqi-sdk /opt/aldebaran/pynaoqi-python2.7-2.5.5.5-linux64
 

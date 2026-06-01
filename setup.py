@@ -17,7 +17,7 @@ setup(
     description="HTTP-bridge der eksponerer NAOqi (TTS, animationer, tablet) for Pepper/NAO over et JSON-API.",
     author="Aarhus Kommune",
     author_email="kriba@aarhus.dk",
-    url="https://github.com/bakspace-itk/pepper-robot-bridge",
+    url="https://github.com/ITKTechLab/pepper-robot-bridge",
     license="MIT",
     package_dir={"": "src"},
     packages=find_packages(where="src"),
