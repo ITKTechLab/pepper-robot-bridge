@@ -164,6 +164,11 @@ if errorlevel 1 (
 )
 
 echo Verificerer pytest...
+REM Clean pytest cache to avoid ImportMismatchError from stale .pyc files
+if exist "tests\__pycache__" rmdir /s /q "tests\__pycache__"
+if exist "tests\__init__.pyc" del /q "tests\__init__.pyc"
+if exist ".pytest_cache" rmdir /s /q ".pytest_cache"
+
 .venv27\Scripts\python.exe -m pytest tests\ -q
 if errorlevel 1 (
     echo FEJL: pytest fejlede

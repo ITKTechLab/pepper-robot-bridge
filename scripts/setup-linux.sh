@@ -177,6 +177,9 @@ else
     exit 1
 fi
 
+# Clean pytest cache to avoid ImportMismatchError from stale .pyc files
+rm -rf tests/__pycache__ tests/__init__.pyc .pytest_cache >/dev/null 2>&1 || true
+
 if "$VENV_PY" -m pytest tests/ -q; then
     echo "       Tests OK"
 else
